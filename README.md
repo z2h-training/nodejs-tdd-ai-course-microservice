@@ -2,6 +2,10 @@
 
 A beginner-friendly REST API for managing training courses.
 
+## Project Creation Guide
+
+See the [TDD prompt list](./prompt-list.md) for the step-by-step AI prompts used to create this project. It demonstrates how to build each feature through the Red, Green, Blue cycle instead of generating the entire application at once.
+
 ## Tech Stack
 
 - Node.js
